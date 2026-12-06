@@ -153,9 +153,6 @@ My development knowledge spans multiple layers of modern software engineering.
 <a href="https://github.com/Gurnoor1-dev/live-dock">
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=Gurnoor1-dev&repo=live-dock&theme=github_dark&hide_border=true" />
 </a>
-<a href="https://github.com/Gurnoor1-dev/Veyro-API">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Gurnoor1-dev&repo=Veyro-API&theme=github_dark&hide_border=true" />
-</a>
 <a href="https://github.com/Gurnoor1-dev/portfolio">
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=Gurnoor1-dev&repo=portfolio&theme=github_dark&hide_border=true" />
 </a>
@@ -189,21 +186,6 @@ An organisation-focused management platform for Infinite Flight virtual airlines
 - Modern management dashboard.
 
 **Repository:** [LiveDock](https://github.com/Gurnoor1-dev/live-dock)
-
-### 🔌 Veyro API
-
-A dedicated backend API for aviation organisation data.
-
-**Technology:** Next.js, Neon, Drizzle ORM and PostgreSQL.
-
-**Highlights:**
-- Organisation endpoints.
-- Pilot endpoints.
-- Paginated flight history.
-- Flight details.
-- API-first architecture.
-
-**Repository:** [Veyro API](https://github.com/Gurnoor1-dev/Veyro-API)
 
 ### 💻 Personal Portfolio
 
